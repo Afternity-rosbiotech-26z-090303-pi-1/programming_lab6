@@ -1,0 +1,329 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron">
+  <diagram id="tasks" name="Страница-1" compactFontSize="9">
+    <mxGraphModel grid="1" gridSize="10" page="1" guides="1" arrows="1" connect="1" math="0" shadow="0" pageScale="1" pageWidth="827" pageHeight="1169">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="task1-v1" parent="1" vertex="1" value="начало" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="162.500000" y="99.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-v2" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:150px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:120px;text-align:center;&quot;&gt;ввод&lt;/div&gt;studentCount, subjectCount;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="117.500000" y="175.400000" width="180" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-v3" parent="1" vertex="1" value="ввести названия предметов, имена студентов и оценки;" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="77.000000" y="239.400000" width="261" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-v4" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:102px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:72px;text-align:center;&quot;&gt;вывод&lt;/div&gt;журнал оценок;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="141.500000" y="289.400000" width="132" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-v5" parent="1" vertex="1" value="вычислить средний балл каждого предмета;&lt;br&gt;выявить предметы со средним баллом ниже 3,5;" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="92.500000" y="353.400000" width="230" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-v6" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:212px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:182px;text-align:center;&quot;&gt;вывод&lt;/div&gt;средние баллы и проблемные предметы;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="86.500000" y="415.400000" width="242" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-v7" parent="1" vertex="1" value="конец" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="162.500000" y="487.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-e1" parent="1" edge="1" source="task1-v1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task1-v2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-e2" parent="1" edge="1" source="task1-v2" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task1-v3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-e3" parent="1" edge="1" source="task1-v3" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task1-v4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-e4" parent="1" edge="1" source="task1-v4" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task1-v5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-e5" parent="1" edge="1" source="task1-v5" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task1-v6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-e6" parent="1" edge="1" source="task1-v6" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task1-v7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task1-title" parent="1" vertex="1" value="Задача 1: &amp;quot;Умный анализатор успеваемости&amp;quot;" style="text;html=1;strokeColor=none;fillColor=none;verticalAlign=middle;rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;whiteSpace=nowrap;fontSize=12;">
+          <mxGeometry x="60.000000" y="14.2" width="295" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-v1" parent="1" vertex="1" value="начало" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="615.500000" y="99.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-v2" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:75px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:45px;text-align:center;&quot;&gt;ввод&lt;/div&gt;text, shift;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="608.000000" y="175.400000" width="105" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-v3" parent="1" vertex="1" value="декодировать текст в символы;&lt;br&gt;зашифровать текст по Цезарю;" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="582.000000" y="239.400000" width="157" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-v4" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:134px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:104px;text-align:center;&quot;&gt;вывод&lt;/div&gt;зашифрованный текст;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="578.500000" y="301.400000" width="164" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-v5" parent="1" vertex="1" value="подсчитать частоты символов, найти палиндромы и вычислить статистику текста;" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="475.000000" y="365.400000" width="371" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-v6" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:187px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:157px;text-align:center;&quot;&gt;вывод&lt;/div&gt;частоты, палиндромы и статистика;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="552.000000" y="415.400000" width="217" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-v7" parent="1" vertex="1" value="конец" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="615.500000" y="487.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-e1" parent="1" edge="1" source="task2-v1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task2-v2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-e2" parent="1" edge="1" source="task2-v2" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task2-v3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-e3" parent="1" edge="1" source="task2-v3" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task2-v4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-e4" parent="1" edge="1" source="task2-v4" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task2-v5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-e5" parent="1" edge="1" source="task2-v5" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task2-v6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-e6" parent="1" edge="1" source="task2-v6" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task2-v7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task2-title" parent="1" vertex="1" value="Задача 2: &amp;quot;Текст-шифровальщик&amp;quot;" style="text;html=1;strokeColor=none;fillColor=none;verticalAlign=middle;rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;whiteSpace=nowrap;fontSize=12;">
+          <mxGeometry x="546.000000" y="14.2" width="229" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v1" parent="1" vertex="1" value="начало" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1125.500000" y="99.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v2" parent="1" vertex="1" value="students = [];" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1132.500000" y="175.400000" width="76" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v3" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:103px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:73px;text-align:center;&quot;&gt;вывод&lt;/div&gt;меню действий;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1104.000000" y="225.400000" width="133" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v4" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:63px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:33px;text-align:center;&quot;&gt;ввод&lt;/div&gt;action;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1124.000000" y="289.400000" width="93" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v5" parent="1" vertex="1" value="action != 0;" style="rhombus;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1125.000000" y="377.400000" width="91" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v6" parent="1" vertex="1" value="action в [1, 2, 3, 4, 5, 6];" style="rhombus;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1088.000000" y="449.400000" width="165" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v7" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:118px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:88px;text-align:center;&quot;&gt;вывод&lt;/div&gt;&amp;quot;Неверный выбор&amp;quot;;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="990.000000" y="505.400000" width="148" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v8" parent="1" vertex="1" value="выполнить выбранное действие;&lt;br&gt;1 - добавить студента;&lt;br&gt;2 - все студенты;&lt;br&gt;3 - изменить студента;&lt;br&gt;4 - удалить студента;&lt;br&gt;5 - топ 5 по среднему баллу;&lt;br&gt;6 - экспорт в файл;" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1195.500000" y="505.400000" width="163" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v9" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:103px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:73px;text-align:center;&quot;&gt;вывод&lt;/div&gt;меню действий;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1104.000000" y="659.400000" width="133" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v10" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:63px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:33px;text-align:center;&quot;&gt;ввод&lt;/div&gt;action;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1124.000000" y="723.400000" width="93" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-v11" parent="1" vertex="1" value="конец" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1125.500000" y="843.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-e1" parent="1" edge="1" source="task3-v1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task3-v2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-e2" parent="1" edge="1" source="task3-v2" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task3-v3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-e3" parent="1" edge="1" source="task3-v3" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task3-v4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-e4" parent="1" edge="1" source="task3-v4" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task3-v5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-e5" parent="1" edge="1" source="task3-v5" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="да" target="task3-v6">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="16.000000" y="0.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e6" parent="1" edge="1" source="task3-v6" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0;exitY=0.5;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="нет" target="task3-v7">
+          <mxGeometry relative="1" as="geometry" x="-0.571429" y="0">
+            <Array as="points">
+              <mxPoint x="1064.000000" y="473.400000" />
+            </Array>
+            <mxPoint x="0.000000" y="-11.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e7" parent="1" edge="1" source="task3-v6" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="да" target="task3-v8">
+          <mxGeometry relative="1" as="geometry" x="-0.571429" y="0">
+            <Array as="points">
+              <mxPoint x="1277.000000" y="473.400000" />
+            </Array>
+            <mxPoint x="0.000000" y="-11.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e8" parent="1" edge="1" source="task3-v7" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=none;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0.5;entryPerimeter=0;" value="" target="task3-e8-junction-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1064.000000" y="635.400000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e9" parent="1" edge="1" source="task3-v8" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=none;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0.5;entryPerimeter=0;" value="" target="task3-e8-junction-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1277.000000" y="635.400000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e10" parent="1" edge="1" source="task3-v9" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task3-v10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-e11" parent="1" edge="1" source="task3-v10" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170.500000" y="795.400000" />
+              <mxPoint x="966.000000" y="795.400000" />
+              <mxPoint x="966.000000" y="353.400000" />
+            </Array>
+            <mxPoint x="1170.500000" y="353.400000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e12" parent="1" edge="1" source="task3-v5" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="нет" target="task3-v11">
+          <mxGeometry relative="1" as="geometry" x="-0.929311" y="0">
+            <Array as="points">
+              <mxPoint x="1382.500000" y="401.400000" />
+              <mxPoint x="1382.500000" y="819.400000" />
+              <mxPoint x="1170.500000" y="819.400000" />
+            </Array>
+            <mxPoint x="0.000000" y="-11.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e8-junction-1" value="" vertex="1" parent="task3-v9" style="ellipse;fillColor=none;strokeColor=none;opacity=0;perimeter=none;movable=0;resizable=0;rotatable=0;connectable=1;">
+          <mxGeometry x="0.5" y="0" relative="1" width="0" height="0" as="geometry">
+            <mxPoint x="0.000000" y="-24.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task3-e8-tail-1" parent="1" edge="1" value="" source="task3-e8-junction-1" target="task3-v9" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;followTerminals=1;endArrow=classic;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task3-title" parent="1" vertex="1" value="Задача 3: &amp;quot;База данных студентов&amp;quot;" style="text;html=1;strokeColor=none;fillColor=none;verticalAlign=middle;rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;whiteSpace=nowrap;fontSize=12;">
+          <mxGeometry x="1051.500000" y="14.2" width="238" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v1" parent="1" vertex="1" value="начало" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1676.000000" y="99.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v2" parent="1" vertex="1" value="books = [];" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1688.000000" y="175.400000" width="66" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v3" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:103px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:73px;text-align:center;&quot;&gt;вывод&lt;/div&gt;меню действий;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1654.500000" y="225.400000" width="133" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v4" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:63px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:33px;text-align:center;&quot;&gt;ввод&lt;/div&gt;action;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1674.500000" y="289.400000" width="93" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v5" parent="1" vertex="1" value="action != 0;" style="rhombus;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1675.500000" y="377.400000" width="91" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v6" parent="1" vertex="1" value="action в [1, 2, 3, 4, 5, 6, 7, 8];" style="rhombus;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1624.500000" y="449.400000" width="193" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v7" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:118px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:88px;text-align:center;&quot;&gt;вывод&lt;/div&gt;&amp;quot;Неверный выбор&amp;quot;;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1526.500000" y="505.400000" width="148" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v8" parent="1" vertex="1" value="выполнить выбранное действие;&lt;br&gt;1 - добавить книгу;&lt;br&gt;2 - каталог;&lt;br&gt;3 - поиск по названию;&lt;br&gt;4 - поиск по автору;&lt;br&gt;5 - поиск по жанру;&lt;br&gt;6 - выдать книгу;&lt;br&gt;7 - вернуть книгу;&lt;br&gt;8 - сортировать по жанру и году;" style="rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingLeft=10;spacingRight=10;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1760.000000" y="505.400000" width="163" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v9" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:103px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:73px;text-align:center;&quot;&gt;вывод&lt;/div&gt;меню действий;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1654.500000" y="683.400000" width="133" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v10" parent="1" vertex="1" value="&lt;div data-io-label=&quot;1&quot; style=&quot;width:63px;white-space:nowrap;&quot;&gt;&lt;div style=&quot;width:33px;text-align:center;&quot;&gt;ввод&lt;/div&gt;action;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;shapeInside=1;fixedSize=1;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1674.500000" y="747.400000" width="93" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-v11" parent="1" vertex="1" value="конец" style="ellipse;align=center;spacing=0;spacingTop=0;spacingBottom=0;spacingLeft=0;spacingRight=0;html=1;whiteSpace=nowrap;fontSize=9;verticalAlign=middle;">
+          <mxGeometry x="1676.000000" y="867.400000" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-e1" parent="1" edge="1" source="task4-v1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task4-v2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-e2" parent="1" edge="1" source="task4-v2" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task4-v3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-e3" parent="1" edge="1" source="task4-v3" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task4-v4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-e4" parent="1" edge="1" source="task4-v4" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task4-v5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-e5" parent="1" edge="1" source="task4-v5" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="да" target="task4-v6">
+          <mxGeometry relative="1" as="geometry" x="0" y="0">
+            <mxPoint x="16.000000" y="0.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e6" parent="1" edge="1" source="task4-v6" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0;exitY=0.5;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="нет" target="task4-v7">
+          <mxGeometry relative="1" as="geometry" x="-0.571429" y="0">
+            <Array as="points">
+              <mxPoint x="1600.500000" y="473.400000" />
+            </Array>
+            <mxPoint x="0.000000" y="-11.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e7" parent="1" edge="1" source="task4-v6" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="да" target="task4-v8">
+          <mxGeometry relative="1" as="geometry" x="-0.571429" y="0">
+            <Array as="points">
+              <mxPoint x="1841.500000" y="473.400000" />
+            </Array>
+            <mxPoint x="0.000000" y="-11.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e8" parent="1" edge="1" source="task4-v7" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=none;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0.5;entryPerimeter=0;" value="" target="task4-e8-junction-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600.500000" y="659.400000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e9" parent="1" edge="1" source="task4-v8" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=none;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0.5;entryPerimeter=0;" value="" target="task4-e8-junction-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1841.500000" y="659.400000" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e10" parent="1" edge="1" source="task4-v9" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="" target="task4-v10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-e11" parent="1" edge="1" source="task4-v10" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=0.5;exitY=1;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1721.000000" y="819.400000" />
+              <mxPoint x="1502.500000" y="819.400000" />
+              <mxPoint x="1502.500000" y="353.400000" />
+            </Array>
+            <mxPoint x="1721.000000" y="353.400000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e12" parent="1" edge="1" source="task4-v5" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;endArrow=classic;followTerminals=1;exitX=1;exitY=0.5;exitPerimeter=1;entryX=0.5;entryY=0;entryPerimeter=0;" value="нет" target="task4-v11">
+          <mxGeometry relative="1" as="geometry" x="-0.933524" y="0">
+            <Array as="points">
+              <mxPoint x="1947.000000" y="401.400000" />
+              <mxPoint x="1947.000000" y="843.400000" />
+              <mxPoint x="1721.000000" y="843.400000" />
+            </Array>
+            <mxPoint x="0.000000" y="-11.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e8-junction-1" value="" vertex="1" parent="task4-v9" style="ellipse;fillColor=none;strokeColor=none;opacity=0;perimeter=none;movable=0;resizable=0;rotatable=0;connectable=1;">
+          <mxGeometry x="0.5" y="0" relative="1" width="0" height="0" as="geometry">
+            <mxPoint x="0.000000" y="-24.000000" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="task4-e8-tail-1" parent="1" edge="1" value="" source="task4-e8-junction-1" target="task4-v9" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;fontSize=9;followTerminals=1;endArrow=classic;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="task4-title" parent="1" vertex="1" value="Задача 4: &amp;quot;Система управления библиотекой&amp;quot;" style="text;html=1;strokeColor=none;fillColor=none;verticalAlign=middle;rounded=0;align=left;spacing=0;spacingTop=10;spacingBottom=10;spacingRight=0;spacingLeft=30;whiteSpace=nowrap;fontSize=12;">
+          <mxGeometry x="1571.000000" y="14.2" width="300" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-line" parent="1" edge="1" value="" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;spacingTop=10;spacingBottom=10;align=left;fontSize=12;spacingLeft=30;">
+          <mxGeometry height="50" width="50" relative="1" as="geometry">
+            <mxPoint x="50.000000" y="54.200000" as="sourcePoint" />
+            <mxPoint x="1900.000000" y="54.200000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
